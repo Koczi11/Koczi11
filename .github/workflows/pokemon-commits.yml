@@ -1,0 +1,46 @@
+name: Generate Pokemon FireRed Commits
+
+on:
+  schedule:
+    # Odświeżanie codziennie o 02:00 UTC
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_pokemon_svg.py"
+      - ".github/workflows/pokemon-commits.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-pokemon-svg:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Pokemon FireRed SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: "Koczi11"
+        run: python scripts/generate_pokemon_svg.py
+
+      - name: Push SVG to output branch
+        run: |
+          cd dist
+          git init
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b output
+          git add pokemon-contributions.svg
+          git commit -m "Update Pokemon FireRed contribution graph"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output
