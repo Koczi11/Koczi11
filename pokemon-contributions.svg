@@ -1,0 +1,776 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 144" width="880" height="144" shape-rendering="crispEdges">
+  <style>
+    .red-walker {
+      animation: red-move 35.46s linear infinite;
+      will-change: transform;
+    }
+    @keyframes red-move {
+  0.0000% { transform: translate(16px, 16px); }
+  0.5076% { transform: translate(32px, 16px); }
+  1.0152% { transform: translate(48px, 16px); }
+  1.5228% { transform: translate(48px, 32px); }
+  2.0305% { transform: translate(48px, 48px); }
+  2.5381% { transform: translate(48px, 64px); }
+  3.0457% { transform: translate(64px, 64px); }
+  3.5533% { transform: translate(64px, 80px); }
+  4.0609% { transform: translate(64px, 96px); }
+  4.5685% { transform: translate(64px, 112px); }
+  5.0761% { transform: translate(64px, 96px); }
+  5.5838% { transform: translate(64px, 80px); }
+  6.0914% { transform: translate(64px, 64px); }
+  6.5990% { transform: translate(64px, 48px); }
+  7.1066% { transform: translate(64px, 32px); }
+  7.6142% { transform: translate(64px, 16px); }
+  8.1218% { transform: translate(80px, 16px); }
+  8.6294% { transform: translate(80px, 32px); }
+  9.1371% { transform: translate(80px, 48px); }
+  9.6447% { transform: translate(80px, 64px); }
+  10.1523% { transform: translate(80px, 80px); }
+  10.6599% { transform: translate(96px, 80px); }
+  11.1675% { transform: translate(96px, 96px); }
+  11.6751% { transform: translate(96px, 112px); }
+  12.1827% { transform: translate(96px, 96px); }
+  12.6904% { transform: translate(96px, 80px); }
+  13.1980% { transform: translate(96px, 64px); }
+  13.7056% { transform: translate(96px, 48px); }
+  14.2132% { transform: translate(96px, 32px); }
+  14.7208% { transform: translate(96px, 16px); }
+  15.2284% { transform: translate(112px, 16px); }
+  15.7360% { transform: translate(112px, 32px); }
+  16.2437% { transform: translate(112px, 48px); }
+  16.7513% { transform: translate(112px, 64px); }
+  17.2589% { transform: translate(112px, 80px); }
+  17.7665% { transform: translate(112px, 96px); }
+  18.2741% { transform: translate(128px, 96px); }
+  18.7817% { transform: translate(128px, 80px); }
+  19.2893% { transform: translate(128px, 64px); }
+  19.7970% { transform: translate(128px, 48px); }
+  20.3046% { transform: translate(128px, 32px); }
+  20.8122% { transform: translate(144px, 32px); }
+  21.3198% { transform: translate(160px, 32px); }
+  21.8274% { transform: translate(176px, 32px); }
+  22.3350% { transform: translate(192px, 32px); }
+  22.8426% { transform: translate(208px, 32px); }
+  23.3503% { transform: translate(208px, 16px); }
+  23.8579% { transform: translate(224px, 16px); }
+  24.3655% { transform: translate(224px, 32px); }
+  24.8731% { transform: translate(224px, 48px); }
+  25.3807% { transform: translate(224px, 64px); }
+  25.8883% { transform: translate(224px, 80px); }
+  26.3959% { transform: translate(224px, 96px); }
+  26.9036% { transform: translate(224px, 112px); }
+  27.4112% { transform: translate(240px, 112px); }
+  27.9188% { transform: translate(256px, 112px); }
+  28.4264% { transform: translate(272px, 112px); }
+  28.9340% { transform: translate(272px, 96px); }
+  29.4416% { transform: translate(272px, 80px); }
+  29.9492% { transform: translate(272px, 64px); }
+  30.4569% { transform: translate(272px, 48px); }
+  30.9645% { transform: translate(272px, 32px); }
+  31.4721% { transform: translate(272px, 16px); }
+  31.9797% { transform: translate(288px, 16px); }
+  32.4873% { transform: translate(304px, 16px); }
+  32.9949% { transform: translate(320px, 16px); }
+  33.5025% { transform: translate(336px, 16px); }
+  34.0102% { transform: translate(352px, 16px); }
+  34.5178% { transform: translate(368px, 16px); }
+  35.0254% { transform: translate(384px, 16px); }
+  35.5330% { transform: translate(384px, 32px); }
+  36.0406% { transform: translate(384px, 48px); }
+  36.5482% { transform: translate(384px, 64px); }
+  37.0558% { transform: translate(384px, 80px); }
+  37.5635% { transform: translate(384px, 96px); }
+  38.0711% { transform: translate(384px, 112px); }
+  38.5787% { transform: translate(400px, 112px); }
+  39.0863% { transform: translate(400px, 96px); }
+  39.5939% { transform: translate(400px, 80px); }
+  40.1015% { transform: translate(400px, 64px); }
+  40.6091% { transform: translate(400px, 48px); }
+  41.1168% { transform: translate(400px, 32px); }
+  41.6244% { transform: translate(400px, 16px); }
+  42.1320% { transform: translate(416px, 16px); }
+  42.6396% { transform: translate(416px, 32px); }
+  43.1472% { transform: translate(416px, 48px); }
+  43.6548% { transform: translate(416px, 64px); }
+  44.1624% { transform: translate(416px, 80px); }
+  44.6701% { transform: translate(432px, 80px); }
+  45.1777% { transform: translate(432px, 96px); }
+  45.6853% { transform: translate(432px, 112px); }
+  46.1929% { transform: translate(448px, 112px); }
+  46.7005% { transform: translate(448px, 96px); }
+  47.2081% { transform: translate(448px, 80px); }
+  47.7157% { transform: translate(448px, 64px); }
+  48.2234% { transform: translate(448px, 48px); }
+  48.7310% { transform: translate(448px, 32px); }
+  49.2386% { transform: translate(448px, 16px); }
+  49.7462% { transform: translate(464px, 16px); }
+  50.2538% { transform: translate(480px, 16px); }
+  50.7614% { transform: translate(480px, 32px); }
+  51.2690% { transform: translate(480px, 48px); }
+  51.7766% { transform: translate(480px, 64px); }
+  52.2843% { transform: translate(480px, 80px); }
+  52.7919% { transform: translate(480px, 96px); }
+  53.2995% { transform: translate(496px, 96px); }
+  53.8071% { transform: translate(496px, 80px); }
+  54.3147% { transform: translate(496px, 64px); }
+  54.8223% { transform: translate(496px, 48px); }
+  55.3299% { transform: translate(496px, 64px); }
+  55.8376% { transform: translate(496px, 80px); }
+  56.3452% { transform: translate(496px, 96px); }
+  56.8528% { transform: translate(496px, 112px); }
+  57.3604% { transform: translate(512px, 112px); }
+  57.8680% { transform: translate(512px, 96px); }
+  58.3756% { transform: translate(512px, 80px); }
+  58.8832% { transform: translate(512px, 64px); }
+  59.3909% { transform: translate(512px, 48px); }
+  59.8985% { transform: translate(512px, 32px); }
+  60.4061% { transform: translate(528px, 32px); }
+  60.9137% { transform: translate(544px, 32px); }
+  61.4213% { transform: translate(544px, 48px); }
+  61.9289% { transform: translate(544px, 64px); }
+  62.4365% { transform: translate(544px, 80px); }
+  62.9442% { transform: translate(544px, 96px); }
+  63.4518% { transform: translate(544px, 112px); }
+  63.9594% { transform: translate(560px, 112px); }
+  64.4670% { transform: translate(560px, 96px); }
+  64.9746% { transform: translate(560px, 80px); }
+  65.4822% { transform: translate(560px, 64px); }
+  65.9898% { transform: translate(560px, 48px); }
+  66.4975% { transform: translate(560px, 32px); }
+  67.0051% { transform: translate(560px, 16px); }
+  67.5127% { transform: translate(576px, 16px); }
+  68.0203% { transform: translate(576px, 32px); }
+  68.5279% { transform: translate(576px, 48px); }
+  69.0355% { transform: translate(576px, 64px); }
+  69.5431% { transform: translate(576px, 80px); }
+  70.0508% { transform: translate(576px, 96px); }
+  70.5584% { transform: translate(592px, 96px); }
+  71.0660% { transform: translate(608px, 96px); }
+  71.5736% { transform: translate(624px, 96px); }
+  72.0812% { transform: translate(624px, 112px); }
+  72.5888% { transform: translate(640px, 112px); }
+  73.0964% { transform: translate(656px, 112px); }
+  73.6041% { transform: translate(656px, 96px); }
+  74.1117% { transform: translate(656px, 80px); }
+  74.6193% { transform: translate(656px, 64px); }
+  75.1269% { transform: translate(656px, 48px); }
+  75.6345% { transform: translate(656px, 32px); }
+  76.1421% { transform: translate(656px, 16px); }
+  76.6497% { transform: translate(672px, 16px); }
+  77.1574% { transform: translate(688px, 16px); }
+  77.6650% { transform: translate(704px, 16px); }
+  78.1726% { transform: translate(704px, 32px); }
+  78.6802% { transform: translate(704px, 48px); }
+  79.1878% { transform: translate(704px, 64px); }
+  79.6954% { transform: translate(704px, 80px); }
+  80.2030% { transform: translate(704px, 96px); }
+  80.7107% { transform: translate(720px, 96px); }
+  81.2183% { transform: translate(720px, 80px); }
+  81.7259% { transform: translate(720px, 64px); }
+  82.2335% { transform: translate(720px, 48px); }
+  82.7411% { transform: translate(720px, 32px); }
+  83.2487% { transform: translate(720px, 16px); }
+  83.7563% { transform: translate(736px, 16px); }
+  84.2640% { transform: translate(752px, 16px); }
+  84.7716% { transform: translate(752px, 32px); }
+  85.2792% { transform: translate(752px, 48px); }
+  85.7868% { transform: translate(752px, 64px); }
+  86.2944% { transform: translate(768px, 64px); }
+  86.8020% { transform: translate(784px, 64px); }
+  87.3096% { transform: translate(800px, 64px); }
+  87.8173% { transform: translate(816px, 64px); }
+  88.3249% { transform: translate(816px, 48px); }
+  88.8325% { transform: translate(816px, 32px); }
+  89.3401% { transform: translate(816px, 16px); }
+  89.8477% { transform: translate(816px, 32px); }
+  90.3553% { transform: translate(816px, 48px); }
+  90.8629% { transform: translate(816px, 64px); }
+  91.3706% { transform: translate(816px, 80px); }
+  91.8782% { transform: translate(832px, 80px); }
+  92.3858% { transform: translate(832px, 96px); }
+  92.8934% { transform: translate(832px, 80px); }
+  93.4010% { transform: translate(832px, 64px); }
+  93.9086% { transform: translate(832px, 48px); }
+  94.4162% { transform: translate(832px, 32px); }
+  94.9239% { transform: translate(832px, 16px); }
+  100% { transform: translate(832px, 16px); }
+    }
+    @keyframes step-a { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes step-b { 0% { opacity: 0; } 50% { opacity: 1; } 100% { opacity: 0; } }
+    .leg-a { animation: step-a 0.36s steps(1, end) infinite; }
+    .leg-b { animation: step-b 0.36s steps(1, end) infinite; }
+    @keyframes dir-down { 0% { opacity: 0; } 1.0152% { opacity: 1; } 2.5381% { opacity: 0; } 3.0457% { opacity: 1; } 4.5685% { opacity: 0; } 8.1218% { opacity: 1; } 10.1523% { opacity: 0; } 10.6599% { opacity: 1; } 11.6751% { opacity: 0; } 15.2284% { opacity: 1; } 17.7665% { opacity: 0; } 23.8579% { opacity: 1; } 26.9036% { opacity: 0; } 35.0254% { opacity: 1; } 38.0711% { opacity: 0; } 42.1320% { opacity: 1; } 44.1624% { opacity: 0; } 44.6701% { opacity: 1; } 45.6853% { opacity: 0; } 50.2538% { opacity: 1; } 52.7919% { opacity: 0; } 54.8223% { opacity: 1; } 56.8528% { opacity: 0; } 60.9137% { opacity: 1; } 63.4518% { opacity: 0; } 67.5127% { opacity: 1; } 70.0508% { opacity: 0; } 71.5736% { opacity: 1; } 72.0812% { opacity: 0; } 77.6650% { opacity: 1; } 80.2030% { opacity: 0; } 84.2640% { opacity: 1; } 85.7868% { opacity: 0; } 89.3401% { opacity: 1; } 91.3706% { opacity: 0; } 91.8782% { opacity: 1; } 92.3858% { opacity: 0; } 94.9239% { opacity: 1; } 100% { opacity: 1; } }
+.dir-down { animation: dir-down 35.46s steps(1, end) infinite; }
+@keyframes dir-up { 0% { opacity: 0; } 4.5685% { opacity: 1; } 7.6142% { opacity: 0; } 11.6751% { opacity: 1; } 14.7208% { opacity: 0; } 18.2741% { opacity: 1; } 20.3046% { opacity: 0; } 22.8426% { opacity: 1; } 23.3503% { opacity: 0; } 28.4264% { opacity: 1; } 31.4721% { opacity: 0; } 38.5787% { opacity: 1; } 41.6244% { opacity: 0; } 46.1929% { opacity: 1; } 49.2386% { opacity: 0; } 53.2995% { opacity: 1; } 54.8223% { opacity: 0; } 57.3604% { opacity: 1; } 59.8985% { opacity: 0; } 63.9594% { opacity: 1; } 67.0051% { opacity: 0; } 73.0964% { opacity: 1; } 76.1421% { opacity: 0; } 80.7107% { opacity: 1; } 83.2487% { opacity: 0; } 87.8173% { opacity: 1; } 89.3401% { opacity: 0; } 92.3858% { opacity: 1; } 94.9239% { opacity: 0; } 100% { opacity: 0; } }
+.dir-up { animation: dir-up 35.46s steps(1, end) infinite; }
+.dir-left { opacity: 0; }
+@keyframes dir-right { 0% { opacity: 1; } 1.0152% { opacity: 0; } 2.5381% { opacity: 1; } 3.0457% { opacity: 0; } 7.6142% { opacity: 1; } 8.1218% { opacity: 0; } 10.1523% { opacity: 1; } 10.6599% { opacity: 0; } 14.7208% { opacity: 1; } 15.2284% { opacity: 0; } 17.7665% { opacity: 1; } 18.2741% { opacity: 0; } 20.3046% { opacity: 1; } 22.8426% { opacity: 0; } 23.3503% { opacity: 1; } 23.8579% { opacity: 0; } 26.9036% { opacity: 1; } 28.4264% { opacity: 0; } 31.4721% { opacity: 1; } 35.0254% { opacity: 0; } 38.0711% { opacity: 1; } 38.5787% { opacity: 0; } 41.6244% { opacity: 1; } 42.1320% { opacity: 0; } 44.1624% { opacity: 1; } 44.6701% { opacity: 0; } 45.6853% { opacity: 1; } 46.1929% { opacity: 0; } 49.2386% { opacity: 1; } 50.2538% { opacity: 0; } 52.7919% { opacity: 1; } 53.2995% { opacity: 0; } 56.8528% { opacity: 1; } 57.3604% { opacity: 0; } 59.8985% { opacity: 1; } 60.9137% { opacity: 0; } 63.4518% { opacity: 1; } 63.9594% { opacity: 0; } 67.0051% { opacity: 1; } 67.5127% { opacity: 0; } 70.0508% { opacity: 1; } 71.5736% { opacity: 0; } 72.0812% { opacity: 1; } 73.0964% { opacity: 0; } 76.1421% { opacity: 1; } 77.6650% { opacity: 0; } 80.2030% { opacity: 1; } 80.7107% { opacity: 0; } 83.2487% { opacity: 1; } 84.2640% { opacity: 0; } 85.7868% { opacity: 1; } 87.8173% { opacity: 0; } 91.3706% { opacity: 1; } 91.8782% { opacity: 0; } 100% { opacity: 0; } }
+.dir-right { animation: dir-right 35.46s steps(1, end) infinite; }
+    @keyframes b0 { 0% { opacity: 1; } 1.0152% { opacity: 0; } 100% { opacity: 0; } }
+.b0 { animation: b0 35.46s steps(1, end) infinite; }
+@keyframes b1 { 0% { opacity: 1; } 2.0305% { opacity: 0; } 100% { opacity: 0; } }
+.b1 { animation: b1 35.46s steps(1, end) infinite; }
+@keyframes b2 { 0% { opacity: 1; } 2.5381% { opacity: 0; } 100% { opacity: 0; } }
+.b2 { animation: b2 35.46s steps(1, end) infinite; }
+@keyframes b3 { 0% { opacity: 1; } 7.6142% { opacity: 0; } 100% { opacity: 0; } }
+.b3 { animation: b3 35.46s steps(1, end) infinite; }
+@keyframes b4 { 0% { opacity: 1; } 7.1066% { opacity: 0; } 100% { opacity: 0; } }
+.b4 { animation: b4 35.46s steps(1, end) infinite; }
+@keyframes b5 { 0% { opacity: 1; } 3.5533% { opacity: 0; } 100% { opacity: 0; } }
+.b5 { animation: b5 35.46s steps(1, end) infinite; }
+@keyframes b6 { 0% { opacity: 1; } 4.0609% { opacity: 0; } 100% { opacity: 0; } }
+.b6 { animation: b6 35.46s steps(1, end) infinite; }
+@keyframes b7 { 0% { opacity: 1; } 4.5685% { opacity: 0; } 100% { opacity: 0; } }
+.b7 { animation: b7 35.46s steps(1, end) infinite; }
+@keyframes b8 { 0% { opacity: 1; } 9.1371% { opacity: 0; } 100% { opacity: 0; } }
+.b8 { animation: b8 35.46s steps(1, end) infinite; }
+@keyframes b9 { 0% { opacity: 1; } 10.1523% { opacity: 0; } 100% { opacity: 0; } }
+.b9 { animation: b9 35.46s steps(1, end) infinite; }
+@keyframes b10 { 0% { opacity: 1; } 14.7208% { opacity: 0; } 100% { opacity: 0; } }
+.b10 { animation: b10 35.46s steps(1, end) infinite; }
+@keyframes b11 { 0% { opacity: 1; } 14.2132% { opacity: 0; } 100% { opacity: 0; } }
+.b11 { animation: b11 35.46s steps(1, end) infinite; }
+@keyframes b12 { 0% { opacity: 1; } 13.7056% { opacity: 0; } 100% { opacity: 0; } }
+.b12 { animation: b12 35.46s steps(1, end) infinite; }
+@keyframes b13 { 0% { opacity: 1; } 13.1980% { opacity: 0; } 100% { opacity: 0; } }
+.b13 { animation: b13 35.46s steps(1, end) infinite; }
+@keyframes b14 { 0% { opacity: 1; } 11.1675% { opacity: 0; } 100% { opacity: 0; } }
+.b14 { animation: b14 35.46s steps(1, end) infinite; }
+@keyframes b15 { 0% { opacity: 1; } 11.6751% { opacity: 0; } 100% { opacity: 0; } }
+.b15 { animation: b15 35.46s steps(1, end) infinite; }
+@keyframes b16 { 0% { opacity: 1; } 17.2589% { opacity: 0; } 100% { opacity: 0; } }
+.b16 { animation: b16 35.46s steps(1, end) infinite; }
+@keyframes b17 { 0% { opacity: 1; } 17.7665% { opacity: 0; } 100% { opacity: 0; } }
+.b17 { animation: b17 35.46s steps(1, end) infinite; }
+@keyframes b18 { 0% { opacity: 1; } 20.3046% { opacity: 0; } 100% { opacity: 0; } }
+.b18 { animation: b18 35.46s steps(1, end) infinite; }
+@keyframes b19 { 0% { opacity: 1; } 19.7970% { opacity: 0; } 100% { opacity: 0; } }
+.b19 { animation: b19 35.46s steps(1, end) infinite; }
+@keyframes b20 { 0% { opacity: 1; } 19.2893% { opacity: 0; } 100% { opacity: 0; } }
+.b20 { animation: b20 35.46s steps(1, end) infinite; }
+@keyframes b21 { 0% { opacity: 1; } 23.3503% { opacity: 0; } 100% { opacity: 0; } }
+.b21 { animation: b21 35.46s steps(1, end) infinite; }
+@keyframes b22 { 0% { opacity: 1; } 26.3959% { opacity: 0; } 100% { opacity: 0; } }
+.b22 { animation: b22 35.46s steps(1, end) infinite; }
+@keyframes b23 { 0% { opacity: 1; } 26.9036% { opacity: 0; } 100% { opacity: 0; } }
+.b23 { animation: b23 35.46s steps(1, end) infinite; }
+@keyframes b24 { 0% { opacity: 1; } 31.4721% { opacity: 0; } 100% { opacity: 0; } }
+.b24 { animation: b24 35.46s steps(1, end) infinite; }
+@keyframes b25 { 0% { opacity: 1; } 28.9340% { opacity: 0; } 100% { opacity: 0; } }
+.b25 { animation: b25 35.46s steps(1, end) infinite; }
+@keyframes b26 { 0% { opacity: 1; } 36.5482% { opacity: 0; } 100% { opacity: 0; } }
+.b26 { animation: b26 35.46s steps(1, end) infinite; }
+@keyframes b27 { 0% { opacity: 1; } 37.0558% { opacity: 0; } 100% { opacity: 0; } }
+.b27 { animation: b27 35.46s steps(1, end) infinite; }
+@keyframes b28 { 0% { opacity: 1; } 37.5635% { opacity: 0; } 100% { opacity: 0; } }
+.b28 { animation: b28 35.46s steps(1, end) infinite; }
+@keyframes b29 { 0% { opacity: 1; } 38.0711% { opacity: 0; } 100% { opacity: 0; } }
+.b29 { animation: b29 35.46s steps(1, end) infinite; }
+@keyframes b30 { 0% { opacity: 1; } 41.6244% { opacity: 0; } 100% { opacity: 0; } }
+.b30 { animation: b30 35.46s steps(1, end) infinite; }
+@keyframes b31 { 0% { opacity: 1; } 41.1168% { opacity: 0; } 100% { opacity: 0; } }
+.b31 { animation: b31 35.46s steps(1, end) infinite; }
+@keyframes b32 { 0% { opacity: 1; } 38.5787% { opacity: 0; } 100% { opacity: 0; } }
+.b32 { animation: b32 35.46s steps(1, end) infinite; }
+@keyframes b33 { 0% { opacity: 1; } 44.1624% { opacity: 0; } 100% { opacity: 0; } }
+.b33 { animation: b33 35.46s steps(1, end) infinite; }
+@keyframes b34 { 0% { opacity: 1; } 45.6853% { opacity: 0; } 100% { opacity: 0; } }
+.b34 { animation: b34 35.46s steps(1, end) infinite; }
+@keyframes b35 { 0% { opacity: 1; } 49.2386% { opacity: 0; } 100% { opacity: 0; } }
+.b35 { animation: b35 35.46s steps(1, end) infinite; }
+@keyframes b36 { 0% { opacity: 1; } 47.2081% { opacity: 0; } 100% { opacity: 0; } }
+.b36 { animation: b36 35.46s steps(1, end) infinite; }
+@keyframes b37 { 0% { opacity: 1; } 52.7919% { opacity: 0; } 100% { opacity: 0; } }
+.b37 { animation: b37 35.46s steps(1, end) infinite; }
+@keyframes b38 { 0% { opacity: 1; } 54.8223% { opacity: 0; } 100% { opacity: 0; } }
+.b38 { animation: b38 35.46s steps(1, end) infinite; }
+@keyframes b39 { 0% { opacity: 1; } 54.3147% { opacity: 0; } 100% { opacity: 0; } }
+.b39 { animation: b39 35.46s steps(1, end) infinite; }
+@keyframes b40 { 0% { opacity: 1; } 53.8071% { opacity: 0; } 100% { opacity: 0; } }
+.b40 { animation: b40 35.46s steps(1, end) infinite; }
+@keyframes b41 { 0% { opacity: 1; } 53.2995% { opacity: 0; } 100% { opacity: 0; } }
+.b41 { animation: b41 35.46s steps(1, end) infinite; }
+@keyframes b42 { 0% { opacity: 1; } 56.8528% { opacity: 0; } 100% { opacity: 0; } }
+.b42 { animation: b42 35.46s steps(1, end) infinite; }
+@keyframes b43 { 0% { opacity: 1; } 59.8985% { opacity: 0; } 100% { opacity: 0; } }
+.b43 { animation: b43 35.46s steps(1, end) infinite; }
+@keyframes b44 { 0% { opacity: 1; } 59.3909% { opacity: 0; } 100% { opacity: 0; } }
+.b44 { animation: b44 35.46s steps(1, end) infinite; }
+@keyframes b45 { 0% { opacity: 1; } 58.8832% { opacity: 0; } 100% { opacity: 0; } }
+.b45 { animation: b45 35.46s steps(1, end) infinite; }
+@keyframes b46 { 0% { opacity: 1; } 60.4061% { opacity: 0; } 100% { opacity: 0; } }
+.b46 { animation: b46 35.46s steps(1, end) infinite; }
+@keyframes b47 { 0% { opacity: 1; } 63.4518% { opacity: 0; } 100% { opacity: 0; } }
+.b47 { animation: b47 35.46s steps(1, end) infinite; }
+@keyframes b48 { 0% { opacity: 1; } 67.0051% { opacity: 0; } 100% { opacity: 0; } }
+.b48 { animation: b48 35.46s steps(1, end) infinite; }
+@keyframes b49 { 0% { opacity: 1; } 67.5127% { opacity: 0; } 100% { opacity: 0; } }
+.b49 { animation: b49 35.46s steps(1, end) infinite; }
+@keyframes b50 { 0% { opacity: 1; } 70.0508% { opacity: 0; } 100% { opacity: 0; } }
+.b50 { animation: b50 35.46s steps(1, end) infinite; }
+@keyframes b51 { 0% { opacity: 1; } 72.0812% { opacity: 0; } 100% { opacity: 0; } }
+.b51 { animation: b51 35.46s steps(1, end) infinite; }
+@keyframes b52 { 0% { opacity: 1; } 72.5888% { opacity: 0; } 100% { opacity: 0; } }
+.b52 { animation: b52 35.46s steps(1, end) infinite; }
+@keyframes b53 { 0% { opacity: 1; } 76.1421% { opacity: 0; } 100% { opacity: 0; } }
+.b53 { animation: b53 35.46s steps(1, end) infinite; }
+@keyframes b54 { 0% { opacity: 1; } 79.1878% { opacity: 0; } 100% { opacity: 0; } }
+.b54 { animation: b54 35.46s steps(1, end) infinite; }
+@keyframes b55 { 0% { opacity: 1; } 79.6954% { opacity: 0; } 100% { opacity: 0; } }
+.b55 { animation: b55 35.46s steps(1, end) infinite; }
+@keyframes b56 { 0% { opacity: 1; } 80.2030% { opacity: 0; } 100% { opacity: 0; } }
+.b56 { animation: b56 35.46s steps(1, end) infinite; }
+@keyframes b57 { 0% { opacity: 1; } 83.2487% { opacity: 0; } 100% { opacity: 0; } }
+.b57 { animation: b57 35.46s steps(1, end) infinite; }
+@keyframes b58 { 0% { opacity: 1; } 81.7259% { opacity: 0; } 100% { opacity: 0; } }
+.b58 { animation: b58 35.46s steps(1, end) infinite; }
+@keyframes b59 { 0% { opacity: 1; } 85.2792% { opacity: 0; } 100% { opacity: 0; } }
+.b59 { animation: b59 35.46s steps(1, end) infinite; }
+@keyframes b60 { 0% { opacity: 1; } 85.7868% { opacity: 0; } 100% { opacity: 0; } }
+.b60 { animation: b60 35.46s steps(1, end) infinite; }
+@keyframes b61 { 0% { opacity: 1; } 86.2944% { opacity: 0; } 100% { opacity: 0; } }
+.b61 { animation: b61 35.46s steps(1, end) infinite; }
+@keyframes b62 { 0% { opacity: 1; } 86.8020% { opacity: 0; } 100% { opacity: 0; } }
+.b62 { animation: b62 35.46s steps(1, end) infinite; }
+@keyframes b63 { 0% { opacity: 1; } 89.3401% { opacity: 0; } 100% { opacity: 0; } }
+.b63 { animation: b63 35.46s steps(1, end) infinite; }
+@keyframes b64 { 0% { opacity: 1; } 88.8325% { opacity: 0; } 100% { opacity: 0; } }
+.b64 { animation: b64 35.46s steps(1, end) infinite; }
+@keyframes b65 { 0% { opacity: 1; } 88.3249% { opacity: 0; } 100% { opacity: 0; } }
+.b65 { animation: b65 35.46s steps(1, end) infinite; }
+@keyframes b66 { 0% { opacity: 1; } 91.3706% { opacity: 0; } 100% { opacity: 0; } }
+.b66 { animation: b66 35.46s steps(1, end) infinite; }
+@keyframes b67 { 0% { opacity: 1; } 94.9239% { opacity: 0; } 100% { opacity: 0; } }
+.b67 { animation: b67 35.46s steps(1, end) infinite; }
+@keyframes b68 { 0% { opacity: 1; } 94.4162% { opacity: 0; } 100% { opacity: 0; } }
+.b68 { animation: b68 35.46s steps(1, end) infinite; }
+@keyframes b69 { 0% { opacity: 1; } 93.9086% { opacity: 0; } 100% { opacity: 0; } }
+.b69 { animation: b69 35.46s steps(1, end) infinite; }
+@keyframes b70 { 0% { opacity: 1; } 93.4010% { opacity: 0; } 100% { opacity: 0; } }
+.b70 { animation: b70 35.46s steps(1, end) infinite; }
+@keyframes b71 { 0% { opacity: 1; } 91.8782% { opacity: 0; } 100% { opacity: 0; } }
+.b71 { animation: b71 35.46s steps(1, end) infinite; }
+@keyframes b72 { 0% { opacity: 1; } 92.3858% { opacity: 0; } 100% { opacity: 0; } }
+.b72 { animation: b72 35.46s steps(1, end) infinite; }
+    </style>
+
+  <defs>
+    <!-- Tło: wzór trawy w stylu Pokemon FireRed -->
+    <pattern id="grass-tile" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#70c850"/>
+      <rect x="0" y="0" width="16" height="1" fill="#78d058"/>
+      <rect x="3" y="4" width="1" height="2" fill="#58b038"/>
+      <rect x="4" y="5" width="1" height="1" fill="#58b038"/>
+      <rect x="11" y="10" width="1" height="2" fill="#58b038"/>
+      <rect x="12" y="11" width="1" height="1" fill="#58b038"/>
+      <rect x="10" y="3" width="2" height="1" fill="#88dc68"/>
+    </pattern>
+
+    <!-- Wzór pikselowych drzew Kanto na ramkę -->
+    <pattern id="tree-tile" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#205828"/>
+      <rect x="1" y="1" width="14" height="12" fill="#308038"/>
+      <rect x="2" y="2" width="12" height="8" fill="#48a040"/>
+      <rect x="4" y="2" width="8" height="4" fill="#68c048"/>
+      <rect x="3" y="10" width="10" height="3" fill="#286830"/>
+      <rect x="6" y="13" width="4" height="3" fill="#584028"/>
+    </pattern>
+
+    <!-- Pokeball (1-3 commity) -->
+    <g id="pokeball">
+      <rect x="4" y="12" width="8" height="2" fill="#387828" opacity="0.55"/>
+      <rect x="5" y="2" width="6" height="1" fill="#181818"/>
+      <rect x="3" y="3" width="2" height="1" fill="#181818"/>
+      <rect x="11" y="3" width="2" height="1" fill="#181818"/>
+      <rect x="5" y="3" width="6" height="1" fill="#e83030"/>
+      <rect x="2" y="4" width="1" height="7" fill="#181818"/>
+      <rect x="13" y="4" width="1" height="7" fill="#181818"/>
+      <rect x="3" y="4" width="10" height="3" fill="#e83030"/>
+      <rect x="4" y="4" width="2" height="1" fill="#ff8080"/>
+      <rect x="3" y="7" width="10" height="1" fill="#181818"/>
+      <rect x="3" y="8" width="10" height="3" fill="#f8f8f8"/>
+      <rect x="3" y="10" width="10" height="1" fill="#d0d8e0"/>
+      <rect x="6" y="6" width="4" height="3" fill="#181818"/>
+      <rect x="7" y="7" width="2" height="1" fill="#f8f8f8"/>
+      <rect x="3" y="11" width="2" height="1" fill="#181818"/>
+      <rect x="11" y="11" width="2" height="1" fill="#181818"/>
+      <rect x="5" y="11" width="6" height="1" fill="#d0d8e0"/>
+      <rect x="5" y="12" width="6" height="1" fill="#181818"/>
+    </g>
+
+    <!-- Greatball (4-5 commitów) -->
+    <g id="greatball">
+      <rect x="4" y="12" width="8" height="2" fill="#387828" opacity="0.55"/>
+      <rect x="5" y="2" width="6" height="1" fill="#181818"/>
+      <rect x="3" y="3" width="2" height="1" fill="#181818"/>
+      <rect x="11" y="3" width="2" height="1" fill="#181818"/>
+      <rect x="5" y="3" width="6" height="1" fill="#2878e0"/>
+      <rect x="2" y="4" width="1" height="7" fill="#181818"/>
+      <rect x="13" y="4" width="1" height="7" fill="#181818"/>
+      <rect x="3" y="4" width="10" height="3" fill="#2878e0"/>
+      <rect x="3" y="4" width="2" height="2" fill="#e83030"/>
+      <rect x="11" y="4" width="2" height="2" fill="#e83030"/>
+      <rect x="6" y="4" width="2" height="1" fill="#68b0ff"/>
+      <rect x="3" y="7" width="10" height="1" fill="#181818"/>
+      <rect x="3" y="8" width="10" height="3" fill="#f8f8f8"/>
+      <rect x="3" y="10" width="10" height="1" fill="#d0d8e0"/>
+      <rect x="6" y="6" width="4" height="3" fill="#181818"/>
+      <rect x="7" y="7" width="2" height="1" fill="#f8f8f8"/>
+      <rect x="3" y="11" width="2" height="1" fill="#181818"/>
+      <rect x="11" y="11" width="2" height="1" fill="#181818"/>
+      <rect x="5" y="11" width="6" height="1" fill="#d0d8e0"/>
+      <rect x="5" y="12" width="6" height="1" fill="#181818"/>
+    </g>
+
+    <!-- Ultraball (6-11 commitów) -->
+    <g id="ultraball">
+      <rect x="4" y="12" width="8" height="2" fill="#387828" opacity="0.55"/>
+      <rect x="5" y="2" width="6" height="1" fill="#181818"/>
+      <rect x="3" y="3" width="2" height="1" fill="#181818"/>
+      <rect x="11" y="3" width="2" height="1" fill="#181818"/>
+      <rect x="5" y="3" width="6" height="1" fill="#f8d030"/>
+      <rect x="2" y="4" width="1" height="7" fill="#181818"/>
+      <rect x="13" y="4" width="1" height="7" fill="#181818"/>
+      <rect x="3" y="4" width="10" height="3" fill="#383840"/>
+      <rect x="4" y="4" width="2" height="3" fill="#f8d030"/>
+      <rect x="10" y="4" width="2" height="3" fill="#f8d030"/>
+      <rect x="3" y="7" width="10" height="1" fill="#181818"/>
+      <rect x="3" y="8" width="10" height="3" fill="#f8f8f8"/>
+      <rect x="3" y="10" width="10" height="1" fill="#d0d8e0"/>
+      <rect x="6" y="6" width="4" height="3" fill="#181818"/>
+      <rect x="7" y="7" width="2" height="1" fill="#f8f8f8"/>
+      <rect x="3" y="11" width="2" height="1" fill="#181818"/>
+      <rect x="11" y="11" width="2" height="1" fill="#181818"/>
+      <rect x="5" y="11" width="6" height="1" fill="#d0d8e0"/>
+      <rect x="5" y="12" width="6" height="1" fill="#181818"/>
+    </g>
+
+    <!-- Masterball (12+ commitów) -->
+    <g id="masterball">
+      <rect x="4" y="12" width="8" height="2" fill="#387828" opacity="0.55"/>
+      <rect x="5" y="2" width="6" height="1" fill="#181818"/>
+      <rect x="3" y="3" width="2" height="1" fill="#181818"/>
+      <rect x="11" y="3" width="2" height="1" fill="#181818"/>
+      <rect x="5" y="3" width="6" height="1" fill="#7838b8"/>
+      <rect x="2" y="4" width="1" height="7" fill="#181818"/>
+      <rect x="13" y="4" width="1" height="7" fill="#181818"/>
+      <rect x="3" y="4" width="10" height="3" fill="#7838b8"/>
+      <rect x="3" y="4" width="2" height="2" fill="#e84898"/>
+      <rect x="11" y="4" width="2" height="2" fill="#e84898"/>
+      <rect x="6" y="4" width="1" height="2" fill="#f8f8f8"/>
+      <rect x="9" y="4" width="1" height="2" fill="#f8f8f8"/>
+      <rect x="7" y="4" width="2" height="1" fill="#f8f8f8"/>
+      <rect x="3" y="7" width="10" height="1" fill="#181818"/>
+      <rect x="3" y="8" width="10" height="3" fill="#f8f8f8"/>
+      <rect x="3" y="10" width="10" height="1" fill="#d0d8e0"/>
+      <rect x="6" y="6" width="4" height="3" fill="#181818"/>
+      <rect x="7" y="7" width="2" height="1" fill="#f8f8f8"/>
+      <rect x="3" y="11" width="2" height="1" fill="#181818"/>
+      <rect x="11" y="11" width="2" height="1" fill="#181818"/>
+      <rect x="5" y="11" width="6" height="1" fill="#d0d8e0"/>
+      <rect x="5" y="12" width="6" height="1" fill="#181818"/>
+    </g>
+
+    <!-- ================= SPRITE'Y KIERUNKOWE REDA (POKEMON FIRERED) ================= -->
+
+    <!-- 1. RED - PRZÓD (ruch w dół) -->
+    <g id="red-down-body">
+      <rect x="3" y="13" width="10" height="2" fill="#204818" opacity="0.45"/>
+      <!-- Czapka FireRed -->
+      <rect x="4" y="-2" width="8" height="1" fill="#181818"/>
+      <rect x="3" y="-1" width="1" height="3" fill="#181818"/>
+      <rect x="12" y="-1" width="1" height="3" fill="#181818"/>
+      <rect x="4" y="-1" width="8" height="3" fill="#e02828"/>
+      <rect x="5" y="0" width="6" height="1" fill="#f8f8f8"/>
+      <rect x="6" y="-1" width="4" height="1" fill="#f8f8f8"/>
+      <rect x="3" y="2" width="10" height="1" fill="#b01818"/>
+      <!-- Włosy i twarz -->
+      <rect x="3" y="3" width="2" height="3" fill="#282830"/>
+      <rect x="11" y="3" width="2" height="3" fill="#282830"/>
+      <rect x="5" y="3" width="6" height="4" fill="#f8c898"/>
+      <rect x="6" y="4" width="1" height="2" fill="#181818"/>
+      <rect x="9" y="4" width="1" height="2" fill="#181818"/>
+      <!-- Kurtka -->
+      <rect x="4" y="7" width="8" height="4" fill="#e02828"/>
+      <rect x="6" y="7" width="1" height="3" fill="#f8f8f8"/>
+      <rect x="9" y="7" width="1" height="3" fill="#f8f8f8"/>
+      <rect x="7" y="7" width="2" height="3" fill="#282830"/>
+      <rect x="4" y="10" width="8" height="1" fill="#f8f8f8"/>
+    </g>
+
+    <!-- 2. RED - TYŁ (ruch w górę) -->
+    <g id="red-up-body">
+      <rect x="3" y="13" width="10" height="2" fill="#204818" opacity="0.45"/>
+      <!-- Tył czapki -->
+      <rect x="4" y="-2" width="8" height="1" fill="#181818"/>
+      <rect x="3" y="-1" width="1" height="4" fill="#181818"/>
+      <rect x="12" y="-1" width="1" height="4" fill="#181818"/>
+      <rect x="4" y="-1" width="8" height="4" fill="#e02828"/>
+      <rect x="4" y="2" width="8" height="1" fill="#b01818"/>
+      <!-- Włosy z tyłu -->
+      <rect x="3" y="3" width="10" height="3" fill="#282830"/>
+      <rect x="4" y="6" width="8" height="1" fill="#181818"/>
+      <!-- Kurtka i żółty plecak FireRed -->
+      <rect x="3" y="7" width="10" height="4" fill="#e02828"/>
+      <rect x="4" y="6" width="8" height="5" fill="#c89828"/>
+      <rect x="5" y="7" width="6" height="3" fill="#f0c848"/>
+      <rect x="5" y="7" width="6" height="1" fill="#f8e078"/>
+    </g>
+
+    <!-- 3. RED - PROFIL W PRAWO (lewo to odbicie lustrzane) -->
+    <g id="red-right-body">
+      <rect x="3" y="13" width="10" height="2" fill="#204818" opacity="0.45"/>
+      <!-- Czapka z daszkiem w prawo -->
+      <rect x="4" y="-2" width="7" height="1" fill="#181818"/>
+      <rect x="3" y="-1" width="1" height="3" fill="#181818"/>
+      <rect x="11" y="-1" width="1" height="3" fill="#181818"/>
+      <rect x="4" y="-1" width="7" height="3" fill="#e02828"/>
+      <rect x="9" y="0" width="2" height="1" fill="#f8f8f8"/>
+      <rect x="4" y="2" width="5" height="1" fill="#e02828"/>
+      <rect x="9" y="2" width="5" height="1" fill="#b01818"/>
+      <!-- Włosy z tyłu i profil twarzy -->
+      <rect x="3" y="2" width="4" height="5" fill="#282830"/>
+      <rect x="7" y="3" width="1" height="2" fill="#282830"/>
+      <rect x="7" y="3" width="5" height="4" fill="#f8c898"/>
+      <rect x="10" y="4" width="1" height="2" fill="#181818"/>
+      <!-- Plecak wystający z tyłu + kurtka -->
+      <rect x="2" y="7" width="3" height="4" fill="#c89828"/>
+      <rect x="3" y="7" width="2" height="3" fill="#f0c848"/>
+      <rect x="5" y="7" width="6" height="4" fill="#e02828"/>
+      <rect x="10" y="7" width="1" height="3" fill="#f8f8f8"/>
+      <rect x="5" y="10" width="6" height="1" fill="#f8f8f8"/>
+    </g>
+
+    <!-- Klatki ruchu rąk i nóg (przód / tył) -->
+    <g id="limbs-vert-a">
+      <rect x="2" y="7" width="2" height="3" fill="#c01818"/>
+      <rect x="2" y="10" width="2" height="1" fill="#f8c898"/>
+      <rect x="12" y="8" width="2" height="2" fill="#c01818"/>
+      <rect x="12" y="10" width="2" height="1" fill="#f8c898"/>
+      <rect x="4" y="11" width="3" height="2" fill="#3068c8"/>
+      <rect x="4" y="13" width="3" height="2" fill="#e02828"/>
+      <rect x="9" y="11" width="3" height="2" fill="#204890"/>
+      <rect x="9" y="13" width="3" height="1" fill="#b01818"/>
+    </g>
+    <g id="limbs-vert-b">
+      <rect x="2" y="8" width="2" height="2" fill="#c01818"/>
+      <rect x="2" y="10" width="2" height="1" fill="#f8c898"/>
+      <rect x="12" y="7" width="2" height="3" fill="#c01818"/>
+      <rect x="12" y="10" width="2" height="1" fill="#f8c898"/>
+      <rect x="4" y="11" width="3" height="2" fill="#204890"/>
+      <rect x="4" y="13" width="3" height="1" fill="#b01818"/>
+      <rect x="9" y="11" width="3" height="2" fill="#3068c8"/>
+      <rect x="9" y="13" width="3" height="2" fill="#e02828"/>
+    </g>
+
+    <!-- Klatki ruchu rąk i nóg (profil w prawo / lewo) -->
+    <g id="limbs-side-a">
+      <rect x="7" y="8" width="3" height="2" fill="#c01818"/>
+      <rect x="10" y="9" width="2" height="1" fill="#f8c898"/>
+      <rect x="4" y="11" width="3" height="2" fill="#204890"/>
+      <rect x="3" y="13" width="3" height="2" fill="#b01818"/>
+      <rect x="8" y="11" width="3" height="2" fill="#3068c8"/>
+      <rect x="9" y="13" width="4" height="2" fill="#e02828"/>
+    </g>
+    <g id="limbs-side-b">
+      <rect x="5" y="8" width="3" height="2" fill="#c01818"/>
+      <rect x="5" y="10" width="2" height="1" fill="#f8c898"/>
+      <rect x="6" y="11" width="4" height="2" fill="#3068c8"/>
+      <rect x="6" y="13" width="5" height="2" fill="#e02828"/>
+    </g>
+  </defs>
+
+  <!-- Ramka drzew Kanto -->
+  <rect x="0" y="0" width="880" height="144" fill="url(#tree-tile)"/>
+
+  <!-- Plansza trawy (53x7 dni) -->
+  <rect x="14" y="14" width="852" height="116" fill="#c8b068"/>
+  <rect x="16" y="16" width="848" height="112" fill="url(#grass-tile)"/>
+
+  <!-- Podświetlenie kratek z Poké Ballami -->
+  <g id="active-tiles">
+    <rect x="49" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="49" y="49" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="49" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="65" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="65" y="33" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="65" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="65" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="65" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="81" y="49" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="81" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="97" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="97" y="33" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="97" y="49" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="97" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="97" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="97" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="113" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="113" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="129" y="33" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="129" y="49" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="129" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="209" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="225" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="225" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="273" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="273" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="385" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="385" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="385" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="385" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="401" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="401" y="33" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="401" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="417" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="433" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="449" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="449" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="481" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="497" y="49" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="497" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="497" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="497" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="497" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="513" y="33" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="513" y="49" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="513" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="529" y="33" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="545" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="561" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="577" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="577" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="625" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="641" y="113" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="657" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="705" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="705" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="705" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="721" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="721" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="753" y="49" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="753" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="769" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="785" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="817" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="817" y="33" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="817" y="49" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="817" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="833" y="17" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="833" y="33" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="833" y="49" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="833" y="65" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="833" y="81" width="14" height="14" fill="#88d860" opacity="0.55"/>
+    <rect x="833" y="97" width="14" height="14" fill="#88d860" opacity="0.55"/>
+  </g>
+
+  <!-- Wszystkie Poké Balle -->
+  <g id="balls">
+    <use href="#pokeball" x="48" y="16" class="b0"/>
+    <use href="#pokeball" x="48" y="48" class="b1"/>
+    <use href="#pokeball" x="48" y="64" class="b2"/>
+    <use href="#pokeball" x="64" y="16" class="b3"/>
+    <use href="#pokeball" x="64" y="32" class="b4"/>
+    <use href="#pokeball" x="64" y="80" class="b5"/>
+    <use href="#pokeball" x="64" y="96" class="b6"/>
+    <use href="#pokeball" x="64" y="112" class="b7"/>
+    <use href="#pokeball" x="80" y="48" class="b8"/>
+    <use href="#pokeball" x="80" y="80" class="b9"/>
+    <use href="#pokeball" x="96" y="16" class="b10"/>
+    <use href="#pokeball" x="96" y="32" class="b11"/>
+    <use href="#pokeball" x="96" y="48" class="b12"/>
+    <use href="#pokeball" x="96" y="64" class="b13"/>
+    <use href="#pokeball" x="96" y="96" class="b14"/>
+    <use href="#pokeball" x="96" y="112" class="b15"/>
+    <use href="#pokeball" x="112" y="80" class="b16"/>
+    <use href="#greatball" x="112" y="96" class="b17"/>
+    <use href="#ultraball" x="128" y="32" class="b18"/>
+    <use href="#masterball" x="128" y="48" class="b19"/>
+    <use href="#masterball" x="128" y="64" class="b20"/>
+    <use href="#greatball" x="208" y="16" class="b21"/>
+    <use href="#pokeball" x="224" y="96" class="b22"/>
+    <use href="#greatball" x="224" y="112" class="b23"/>
+    <use href="#masterball" x="272" y="16" class="b24"/>
+    <use href="#pokeball" x="272" y="96" class="b25"/>
+    <use href="#pokeball" x="384" y="64" class="b26"/>
+    <use href="#greatball" x="384" y="80" class="b27"/>
+    <use href="#pokeball" x="384" y="96" class="b28"/>
+    <use href="#pokeball" x="384" y="112" class="b29"/>
+    <use href="#pokeball" x="400" y="16" class="b30"/>
+    <use href="#pokeball" x="400" y="32" class="b31"/>
+    <use href="#pokeball" x="400" y="112" class="b32"/>
+    <use href="#ultraball" x="416" y="80" class="b33"/>
+    <use href="#ultraball" x="432" y="112" class="b34"/>
+    <use href="#ultraball" x="448" y="16" class="b35"/>
+    <use href="#ultraball" x="448" y="80" class="b36"/>
+    <use href="#greatball" x="480" y="96" class="b37"/>
+    <use href="#ultraball" x="496" y="48" class="b38"/>
+    <use href="#ultraball" x="496" y="64" class="b39"/>
+    <use href="#pokeball" x="496" y="80" class="b40"/>
+    <use href="#ultraball" x="496" y="96" class="b41"/>
+    <use href="#pokeball" x="496" y="112" class="b42"/>
+    <use href="#pokeball" x="512" y="32" class="b43"/>
+    <use href="#masterball" x="512" y="48" class="b44"/>
+    <use href="#pokeball" x="512" y="64" class="b45"/>
+    <use href="#pokeball" x="528" y="32" class="b46"/>
+    <use href="#pokeball" x="544" y="112" class="b47"/>
+    <use href="#masterball" x="560" y="16" class="b48"/>
+    <use href="#greatball" x="576" y="16" class="b49"/>
+    <use href="#pokeball" x="576" y="96" class="b50"/>
+    <use href="#pokeball" x="624" y="112" class="b51"/>
+    <use href="#masterball" x="640" y="112" class="b52"/>
+    <use href="#pokeball" x="656" y="16" class="b53"/>
+    <use href="#pokeball" x="704" y="64" class="b54"/>
+    <use href="#pokeball" x="704" y="80" class="b55"/>
+    <use href="#pokeball" x="704" y="96" class="b56"/>
+    <use href="#pokeball" x="720" y="16" class="b57"/>
+    <use href="#pokeball" x="720" y="64" class="b58"/>
+    <use href="#pokeball" x="752" y="48" class="b59"/>
+    <use href="#ultraball" x="752" y="64" class="b60"/>
+    <use href="#ultraball" x="768" y="64" class="b61"/>
+    <use href="#ultraball" x="784" y="64" class="b62"/>
+    <use href="#ultraball" x="816" y="16" class="b63"/>
+    <use href="#pokeball" x="816" y="32" class="b64"/>
+    <use href="#ultraball" x="816" y="48" class="b65"/>
+    <use href="#greatball" x="816" y="80" class="b66"/>
+    <use href="#masterball" x="832" y="16" class="b67"/>
+    <use href="#masterball" x="832" y="32" class="b68"/>
+    <use href="#masterball" x="832" y="48" class="b69"/>
+    <use href="#greatball" x="832" y="64" class="b70"/>
+    <use href="#greatball" x="832" y="80" class="b71"/>
+    <use href="#ultraball" x="832" y="96" class="b72"/>
+  </g>
+
+  <!-- Animowany Red z kierunkowymi sprite'ami -->
+  <g class="red-walker">
+    <!-- Przód (dół) -->
+    <g class="dir-down">
+      <use href="#red-down-body"/>
+      <use href="#limbs-vert-a" class="leg-a"/>
+      <use href="#limbs-vert-b" class="leg-b"/>
+    </g>
+
+    <!-- Tył (góra) -->
+    <g class="dir-up">
+      <use href="#red-up-body"/>
+      <use href="#limbs-vert-a" class="leg-a"/>
+      <use href="#limbs-vert-b" class="leg-b"/>
+    </g>
+
+    <!-- Prawo -->
+    <g class="dir-right">
+      <use href="#red-right-body"/>
+      <use href="#limbs-side-a" class="leg-a"/>
+      <use href="#limbs-side-b" class="leg-b"/>
+    </g>
+
+    <!-- Lewo (odbicie lustrzane profilu prawego) -->
+    <g class="dir-left">
+      <g transform="translate(16, 0) scale(-1, 1)">
+        <use href="#red-right-body"/>
+        <use href="#limbs-side-a" class="leg-a"/>
+        <use href="#limbs-side-b" class="leg-b"/>
+      </g>
+    </g>
+  </g>
+</svg>
